@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Document</title>
+  </head>
+  <body>
+    <h1 class="title">Консультант по погоде</h1>
+    <nav class="nav">
+      <form action="get">
+        Температура <input ctype="number" min="-40" max="40" class="number"/>°C
+      </form>
+
+      <form action="get">
+        Влажность
+        <select class="select">
+          <option>низкая</option>
+          <option selected>средняя</option>
+          <option>высокая</option>
+        </select>
+      </form>
+
+      <form action="get" class="checkbox_wrapper">
+        Осадки
+        <input type="checkbox" class="checkbox"/>
+      </form>
+    </nav>
+
+    <section>
+    <div class="recommendations">
+      <p class="clothes">Одежда: Легкая, дышащая, короткие брюки и футболка.</p>
+      <p class="shoes">Обувь: Легкая — сандалии или открытые туфли</p>
+      <p class="accessories">Аксессуары: Солнцезащитные очки, головной убор.</p>
+    </div>  
+      <img src="/img/image 1.svg" alt="Мужчина в летне-весенней одежде" class="img"/>
+    </section>
+    <script defer src="/js/weather.js"></script>
+  </body>
+
+</html>

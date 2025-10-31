@@ -1,0 +1,82 @@
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 37px;
+
+  .title {
+    font-weight: 600;
+    font-size: 32px;
+    color: #125300;
+  }
+
+  .nav {
+    width: 622px;
+    height: 33px;
+    display: flex;
+    justify-content: space-between;
+    gap: 60px;
+    margin-bottom: 119px;
+
+    form {
+      font-weight: 600;
+      font-size: 16px;
+      color: #125300;
+      display: flex;
+      align-items: center;
+
+      .number {
+        border: 1px solid rgba(100, 169, 54, 0.6);
+        border-radius: 7px;
+        width: 60px;
+        height: 33px;
+        margin-left: 14px;
+        margin-right: 11px;
+        padding: 8px 21px 8px 21px;
+        box-sizing: border-box;
+        font-weight: 500;
+        font-size: 14px;
+        color: #125300;
+      }
+
+      .select {
+        border: 1px solid rgba(100, 169, 54, 0.6);
+        border-radius: 7px;
+        width: 112px;
+        height: 33px;
+        box-sizing: border-box;
+        font-weight: 500;
+        font-size: 14px;
+        color: #125300;
+        margin-left: 8px;
+      }
+
+      .checkbox_wrapper {
+        font-weight: 600;
+        font-size: 16px;
+        color: #125300;
+        box-sizing: border-box;
+
+        .checkbox {
+          border: 1px solid rgba(100, 169, 54, 0.6);
+          width: 15px;
+          height: 15px;
+        }
+      }
+    }
+  }
+
+  section{
+    width: 420px;
+    height: 291px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+
+
+  }
+}
+
+.img_cold { 
+    background-image: url(/img/cold.svg);
+}
