@@ -1,0 +1,79 @@
+.wrapper {
+  border-radius: 8px;
+  width: 750px;
+  height: 686px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-around;
+  padding-top: 33px;
+  padding-bottom: 101px;
+  margin: 173px 347px 165px 342px;
+}
+
+.title {
+  display: block;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-weight: 600;
+  font-size: 32px;
+  color: #125300;
+  margin-bottom: 70px;
+}
+
+.form {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  width: 621px;
+  height: 33px;
+  margin-bottom: 119px;
+  overflow-wrap: break-word;
+  white-space: nowrap;
+}
+
+.form p{
+  display: block;
+  font-family: "Inter-SemiBold", sans-serif;
+  font-weight: 600;
+  font-size: 16px;
+  color: #125300;
+}
+
+
+.temperature {
+  border: 1px solid rgba(100, 169, 54, 0.6);
+  border-radius: 7px;
+  width: 60px;
+  height: 33px;
+  padding: 8px 21px;
+  margin-left: 14px;
+  margin-right: 11px;
+
+  font-family: "Inter-Medium", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.temperature:hover {
+  border: 2px solid rgba(100, 169, 54, 0.6);
+}
+
+.humidity {
+  border: 1px solid rgba(100, 169, 54, 0.6);
+  border-radius: 7px;
+  width: 112px;
+  height: 33px;
+  margin-left: 8px;
+  color: #125300;
+  font-family: "Inter-Medium", sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.checkbox {
+  border: 1px solid rgba(100, 169, 54, 0.6);
+  width: 15px;
+  height: 15px;
+  margin-left: 8px;
+}
