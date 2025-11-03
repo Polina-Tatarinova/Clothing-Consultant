@@ -1,0 +1,11 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  border: 1px solid #000;
+  width: 1440px;
+  height: 1024px;
+  background: #b3b9af;
+  margin: 0 auto;
+}

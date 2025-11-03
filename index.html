@@ -3,40 +3,49 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/import.css" />
     <title>Document</title>
   </head>
   <body>
-    <h1 class="title">Консультант по погоде</h1>
-    <nav class="nav">
-      <form action="get">
-        Температура <input ctype="number" min="-40" max="40" class="number"/>°C
-      </form>
+    <main class="wrapper">
+      <h1 class="title">Консультант по погоде</h1>
 
-      <form action="get">
-        Влажность
-        <select class="select">
-          <option>низкая</option>
-          <option selected>средняя</option>
-          <option>высокая</option>
+      <form action="get" class="form">
+        <p>Температура
+        <input ctype="number" min="-40" max="40" class="temperature" />
+        °C</p>
+        
+        <p>Влажность
+        <select class="humidity">
+          <option value="humidity_small">низкая</option>
+          <option selected value="humidity_middle">средняя</option>
+          <option value="humidity_high">высокая</option>
         </select>
+</p>
+
+        <p>Осадки
+        <input type="checkbox" class="checkbox" /></p>
       </form>
 
-      <form action="get" class="checkbox_wrapper">
-        Осадки
-        <input type="checkbox" class="checkbox"/>
-      </form>
-    </nav>
-
-    <section>
-    <div class="recommendations">
-      <p class="clothes">Одежда: Легкая, дышащая, короткие брюки и футболка.</p>
-      <p class="shoes">Обувь: Легкая — сандалии или открытые туфли</p>
-      <p class="accessories">Аксессуары: Солнцезащитные очки, головной убор.</p>
-    </div>  
-      <img src="/img/image 1.svg" alt="Мужчина в летне-весенней одежде" class="img"/>
-    </section>
+      <section class="result_data">
+        <div class="recommendations_list">
+          <p class="clothes">
+            <b>Одежда:</b> Легкая, дышащая, короткие брюки и футболка.
+          </p>
+          <p class="shoes">
+            <b>Обувь:</b> Легкая — сандалии или открытые туфли
+          </p>
+          <p class="accessories">
+            <b>Аксессуары:</b> Солнцезащитные очки, головной убор.
+          </p>
+        </div>
+        <img
+          src="/img/image 1.svg"
+          alt="Мужчина в летне-весенней одежде"
+          class="img"
+        />
+      </section>
+    </main>
     <script defer src="/js/weather.js"></script>
   </body>
-
 </html>

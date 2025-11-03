@@ -1,0 +1,32 @@
+.result_data {
+  width: 420px;
+  height: 291px;
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+  margin: 0 auto; 
+}
+
+.recommendations_list {
+  width: 211px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  color: #125300;
+}
+
+.recommendations_list p {
+  display: block;
+  height: 34px;
+
+  color: #125300;
+  font-family: "Inter-ExtraBold", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  line-height: 150%;
+  font-size: 11px;
+}
+
+.recommendations_list p + .recommendations_list p {
+  gap: 40px;
+}
